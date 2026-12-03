@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # BigBasket Clone (React + Express + MongoDB)
 
 A learning/demo grocery storefront. It includes product browsing, basket, checkout, and email/password registration and login.
@@ -41,3 +42,6 @@ Click Login in the website header. Choose Register to create an account with a n
 - Run `npm run seed` once after starting MongoDB to create database products. Re-running the seed script replaces the products collection.
 - The frontend has sample products as a display fallback. Checkout requires products loaded from MongoDB, so seed the database first.
 - No real payment gateway is connected.
+=======
+# bigbasket2
+>>>>>>> a62bff207cdf98176817b62c446db287718f00d4
